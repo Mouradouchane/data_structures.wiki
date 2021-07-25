@@ -1,8 +1,8 @@
 ### Welcome to data_structures wiki/Docs : [![](https://img.shields.io/badge/Wiki%2FDocs-Beta-blue)](#)
 
 #### table of content :
-[download](#download)
-[usage](#usage)
+* download
+* usage
 
 ### download :
 > 1 - in your **terminal **or **cmd** depend on your operation system 
