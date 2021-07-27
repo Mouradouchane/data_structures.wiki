@@ -1,8 +1,8 @@
 ### Welcome to data_structures wiki/Docs : [![](https://img.shields.io/badge/Wiki%2FDocs-Beta-blue)](#)
 
 #### list of 'data structures' :
-* linked lists
-* [stacks](/Mouradouchane/data_structures/wiki/linked-lists)
+* [linked lists](/Mouradouchane/data_structures/wiki/linked list)
+* [stacks](/Mouradouchane/data_structures/wiki/stacks)
 
 ### download :
 > 1 - in your **terminal **or **cmd** depend on your operation system 
