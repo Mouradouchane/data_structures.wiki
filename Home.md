@@ -2,7 +2,7 @@
 
 #### list of 'data structures' :
 * linked lists
-* [stacks](Mouradouchane/data_structures/wiki/linked-lists)
+* [stacks](/Mouradouchane/data_structures/wiki/linked-lists)
 
 ### download :
 > 1 - in your **terminal **or **cmd** depend on your operation system 
