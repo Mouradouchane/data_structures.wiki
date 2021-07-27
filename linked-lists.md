@@ -1,6 +1,5 @@
 ### linked lists : 
 
-
 #### time complexity of all functions :
 functions | singly | doubly  | singly circular
 ------------ | ------------- | ------------- | ------------- 
@@ -26,3 +25,38 @@ toArray         | [![](https://img.shields.io/badge/O-(N)-success)](#) | [![](ht
 clear           | [![](https://img.shields.io/badge/O-(N)-success)](#) | [![](https://img.shields.io/badge/O-(N)-success)](#) |  [![](https://img.shields.io/badge/O-(N)-success)](#) | 
 print        | [![](https://img.shields.io/badge/O-(N)-success)](#) | [![](https://img.shields.io/badge/O-(N)-success)](#) |  [![](https://img.shields.io/badge/O-(N)-success)](#) | 
 operator +=     | [![](https://img.shields.io/badge/O-(1)-blueviolet)](#) to [![](https://img.shields.io/badge/O-(N)-success)](#) | [![](https://img.shields.io/badge/O-(1)-blueviolet)](#) to [![](https://img.shields.io/badge/O-(N)-success)](#) | [![](https://img.shields.io/badge/O-(1)-blueviolet)](#) to [![](https://img.shields.io/badge/O-(N)-success)](#) | 
+
+### usage example : 
+```c++
+  // include doubly linked list header file  
+  #include "linkedlists/doubly_LinkedList.hpp"
+  
+  // using linked list name space [optional !] 
+  using namespace linkedlist;
+   
+  int main(){
+    // create a doubly linked list [optional !] 
+    doubly_LinkeList linked_ints<int>;  
+
+    return 0;
+  }
+
+```
+
+
+### reference : 
+[![](https://img.shields.io/badge/O-(1)-blueviolet)](#) **length** : function return length of linked list
+
+example : 
+```c++
+  int main(){
+    // empty linked list !
+    linkedlist::singly_LinkeList linked_test<int>;  
+    
+   // call length method
+    std::cout << linked_test.length() ; // return ==> 0
+    return 0;
+  }
+
+```
+ 
